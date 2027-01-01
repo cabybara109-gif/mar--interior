@@ -1,0 +1,12 @@
+MARÉ INTERIOR — PROJETO 2027
+
+1. Extraia todos os arquivos deste ZIP.
+2. Publique a pasta em um serviço de hospedagem estática HTTPS (por exemplo, GitHub Pages ou Netlify). O index.html deve ficar na raiz do site junto com os demais arquivos.
+3. Abra o endereço HTTPS no Chrome do Android. Após carregar, use o menu ⋮ > Instalar aplicativo ou Adicionar à tela inicial (o nome pode variar).
+4. Abra uma vez com internet para preparar o uso offline. O ícone e a tela inicial são gerados pelo navegador a partir do manifesto.
+
+Abrir index.html diretamente permite testar a interface, mas não ativa a instalação PWA nem o modo offline via service worker.
+
+Os dados são locais ao navegador/origem. No painel Início, exporte backups JSON regularmente. A instalação em outro endereço ou navegador não transfere os dados automaticamente. Limpar dados do navegador pode apagar registros. Não registre informações sensíveis em um aparelho compartilhado.
+
+O pacote é um PWA, não um APK. Não exige servidor de banco de dados. Para atualizar o cache ao publicar uma nova versão, altere a versão CACHE em sw.js.
